@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>UseIt 原型库</title>
+  <script>
+    const pricingViews = new Set(['#create', '#canvas', '#preview', '#detail', '#catalog', '#prices', '#stands', '#badge']);
+    function openLegacyPricingLink() {
+      if (pricingViews.has(location.hash)) {
+        location.replace(`pages/pricing/${location.search}${location.hash}`);
+      }
+    }
+    openLegacyPricingLink();
+    addEventListener('hashchange', openLegacyPricingLink);
+  </script>
+  <link rel="stylesheet" href="assets/library/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout">
+      <a class="brand" href="./" aria-label="UseIt 原型库首页">UseIt</a>
+    </div>
+  </header>
+  <main class="layout">
+    <div class="intro">
+      <h1>原型库</h1>
+      <p>打开交互原型，走一遍操作流程。</p>
+    </div>
+    <div class="projects">
+      <article class="project procurement" aria-labelledby="procurement-title">
+        <div class="project-content">
+          <p class="category">订单履约</p>
+          <h2 id="procurement-title">采购工作台</h2>
+          <p>用模拟订单试走批量下载、分批发包、付款后登记和原订单回查。</p>
+          <a class="open" href="pages/procurement-workbench/" aria-label="打开采购工作台原型">打开原型</a>
+        </div>
+      </article>
+      <article class="project pricing" aria-labelledby="pricing-title">
+        <div class="project-content">
+          <p class="category">创作与制品</p>
+          <h2 id="pricing-title">制品价格展示</h2>
+          <p>查看创作、设计预览和制品详情中的实物制作参考价。</p>
+          <a class="open" href="pages/pricing/" aria-label="打开制品价格展示原型">打开原型</a>
+        </div>
+        <nav class="project-links" aria-label="制品价格展示的页面">
+          <a href="pages/pricing/#create">创作首页</a>
+          <a href="pages/pricing/#canvas">创作画布</a>
+          <a href="pages/pricing/#preview">设计预览</a>
+          <a href="pages/pricing/#detail">挂件详情</a>
+          <a href="pages/pricing/#catalog">制品目录</a>
+        </nav>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

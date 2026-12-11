@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>UseIt · 制品价格展示示意</title><link rel="stylesheet" href="../../assets/pricing/style.css"><script defer src="../../assets/pricing/app.js"></script></head>
+<body>
+<header class="demo"><div><b>UseIt Studio</b><span class="divider"></span>价格入口示意 <a class="back-to-hub" href="../../">返回原型目录</a></div><nav aria-label="切换示意图"><a href="#create">创作首页</a><a href="#canvas">创作画布</a><a href="#preview">设计预览</a><a href="#detail">挂件详情</a><a href="#catalog">制品目录</a></nav></header>
+<div class="shell"><aside aria-label="工作台导航示意"><strong class="brand"><i>u</i> UseIt <small>测试版</small></strong>
+<a class="sideitem" id="sideCreate" href="#create"><span>✎</span>创作</a><a class="sideitem" id="sideProject" href="#preview"><span>▱</span>项目</a><div class="sideitem"><span>✧</span>灵感</div><div class="sideitem"><span>▤</span>商城</div><a class="sideitem" id="sideProducts" href="#catalog"><span>◇</span>制品</a><div class="recent">最近项目</div></aside>
+<main>
+<section id="create" hidden>
+  <div class="crumb">工作台 <span>›</span> 创作</div>
+  <div class="createintro">
+    <h1>今天想做点什么？</h1>
+    <div class="composer">
+      <textarea id="draft" aria-label="创作描述" placeholder="描述你想做的东西，例如一款透明亚克力挂件……"></textarea>
+      <div class="composerfoot"><span>创作示意</span><a class="actionlink" href="#preview">查看完成示例</a></div>
+    </div>
+    <div class="galleryhint"><span class="hintfull">或者在下面挑一款，照着做你自己的</span><span class="hintshort">挑一款，做你自己的</span><button id="checkBudget" aria-haspopup="dialog" aria-controls="budgetPanel">查实物制作价</button></div>
+    <dialog class="budgetpanel" id="budgetPanel" aria-labelledby="budgetTitle">
+      <div class="panelhead"><h2 id="budgetTitle">实物制作参考价</h2><button id="closeBudget" class="quiet" autofocus>关闭</button></div>
+      <p class="note">按你想定制的规格估价。首页作品卡片显示该作品的售价。</p>
+      <div class="choices">
+        <label>制品<select id="budgetType"><option value="pendant">亚克力挂件</option><option value="stand">亚克力立牌</option></select></label>
+        <label>最长边档位<select id="budgetSize"></select></label>
+        <label id="standLabel" hidden>结构<select id="standKind"><option value="1">单插</option><option value="2">双插整套</option><option value="3">三插整套</option></select></label>
+      </div>
+      <div class="budgetresult"><output id="budgetPrice" aria-live="polite"></output><a id="compareSizes" href="#prices">查看全部尺寸</a></div>
+    </dialog>
+  </div>
+  <section class="workgallery" aria-labelledby="galleryTitle">
+    <div class="galleryhead"><h2 id="galleryTitle">圣诞特辑</h2><a href="https://studio.useit.im/#/shop" target="_blank" rel="noopener">去商城查看</a></div>
+    <div class="workgrid">
+      <a class="seasoncover" href="https://studio.useit.im/#/shop" target="_blank" rel="noopener"><strong>你的圣诞礼物<br>从这里开始</strong><span>去商城逛逛</span></a>
+      <article class="workcard"><img src="../../assets/pricing/work-0.jpg" alt="小狗造型挂件与行李箱"><h3>狗，拉走你的行李</h3><p>US$3.30</p></article>
+      <article class="workcard"><img src="../../assets/pricing/work-1.jpg" alt="懒猫造型的宠物定制钥匙扣"><h3>搞怪宠物定制钥匙扣</h3><p>US$3.30</p></article>
+    </div>
+  </section>
+</section>
+<section id="canvas" hidden>
+  <div class="crumb"><a href="#create">工作台</a><span>›</span>项目</div>
+  <div class="title"><h1>创作画布</h1><span class="editorMode">编辑中</span></div>
+  <div class="editorShell">
+    <div class="editorStage">
+      <div class="stageTop"><label>画板名称 <input id="artName" aria-label="画板名称" value="我的亚克力设计" maxlength="28"></label></div>
+      <div class="artArea"><div class="artObject" id="artObject">
+        <img id="artPendant" src="../../assets/pricing/p3.webp" alt="画布上的亚克力挂件">
+        <img id="artStand" src="../../assets/pricing/p1.webp" alt="画布上的亚克力立牌示意" hidden>
+        <div class="blankArt" id="blankArt" hidden>选择制品后显示示意图</div>
+        <span class="handle tl"></span><span class="handle tr"></span><span class="handle bl"></span><span class="handle br"></span>
+        <span class="artDimension" id="artDimension"></span>
+      </div></div>
+      <div class="stageBottom"><span>画布缩放</span><button id="zoomOut" aria-label="缩小画布">−</button><output id="zoomLabel">100%</output><button id="zoomIn" aria-label="放大画布">＋</button></div>
+    </div>
+    <div class="editorInspector">
+      <h2>制品属性</h2>
+      <label>制品<select id="editType"><option value="">请选择制品</option><option value="pendant" selected>亚克力挂件</option><option value="stand">亚克力立牌</option></select></label>
+      <label>最长边档位<select id="editSize"></select></label>
+      <label id="editStructureLabel" hidden>立牌结构<select id="editStructure"><option value="">请选择结构</option><option value="1">单插</option><option value="2">双插整套</option><option value="3">三插整套</option></select></label>
+      <section class="editorQuote"><h3>当前制作参考价</h3><output id="editorAmount" aria-live="polite"></output>
+        <details id="editorDetails"><summary>计价说明</summary><p id="editorBasis"></p><p>运费和额外工艺费用在下单时确认。</p></details>
+      </section>
+    </div>
+  </div>
+</section>
+<section id="preview" hidden>
+  <div class="crumb"><a href="#create">创作</a><span>›</span> 项目预览</div>
+  <div class="title"><h1>挂件设计预览</h1><span class="done">设计已完成 · 示例</span></div>
+  <div class="proofgrid">
+    <figure class="proofcanvas"><img src="../../assets/pricing/p3.webp" alt="完成示例：带银色挂扣的透明亚克力挂件"><figcaption>成品效果 <span id="canvasSize"></span></figcaption></figure>
+    <article class="proofpanel">
+      <div class="crumb">当前设计</div><h2>亚克力挂件</h2>
+      <div class="proofspec"><label for="proofSize">最长边</label><select id="proofSize"></select></div>
+      <div class="quote"><div class="quotehead"><b>本款制作参考价</b><span>1 件</span></div>
+        <output class="price" id="proofPrice" aria-live="polite"></output>
+        <div class="quotefoot"><span id="proofWeight"></span><button id="proofToggle" aria-expanded="false" aria-controls="proofDetails">查看本款价格明细</button></div>
+      </div>
+      <div id="proofDetails" class="proofdetails" hidden><h3>本款价格明细</h3><dl><dt>计价规格</dt><dd id="proofSpecText"></dd><dt>数量</dt><dd>1 件</dd><dt>制作小计（参考）</dt><dd id="proofSubtotal"></dd></dl><p class="note">运费及额外工艺费用需在实际下单时确认。</p></div>
+      <p class="note">价格随当前设计尺寸更新。</p>
+    </article>
+  </div>
+</section>
+<section id="detail">
+<div class="crumb"><a href="#catalog">制品</a><span>›</span>谷子 / 周边</div><div class="title"><h1>亚克力挂件</h1></div>
+<div class="detailgrid"><figure><img src="../../assets/pricing/p3.webp" alt="UseIt 亚克力挂件，透明挂片与银色挂扣"><figcaption>制品预览 <span>亚克力 · 双面</span></figcaption></figure>
+<article><div class="line"><h2>亚克力挂件</h2><small>acrylic-keychain</small></div><p class="copy">按画面外轮廓切割、留孔穿挂扣，可做钥匙扣、包挂和手机挂饰。</p>
+<div class="spec"><h3>参数</h3><span>板厚 3 mm</span></div>
+<h4>最长边档位</h4><div id="sizes" class="sizes" aria-label="选择挂件最长边"></div>
+<div class="quote" aria-live="polite"><div class="quotehead"><b>制作参考价</b><span id="sizeLabel"></span></div><div class="price" id="price"></div><div class="quotefoot"><span id="weight"></span><button id="toggleSizes" aria-expanded="false">查看尺寸价目表</button></div></div>
+<div id="miniTable" hidden></div>
+<p class="note">按挂件最长边查价，金额为美元。工艺及数量调整以实际报价为准。</p>
+</article></div></section>
+<section id="catalog" hidden><div class="crumb">制品目录</div><div class="title"><h1>制品</h1><button class="mainbtn" id="openPrices" aria-controls="allPrices" aria-expanded="false">全部制作价格</button></div>
+<div class="catalogbody"><div id="allPrices" class="allprices" hidden><div class="panelhead"><div><h2>全部制作价格</h2><p class="note">按品类和最长边查询 · 美元参考价</p></div><button class="quiet" id="closePrices">收起价目表</button></div>
+<div id="types" class="types" aria-label="价格表品类"><button data-type="pendant">亚克力挂件</button><button data-type="stand">亚克力立牌</button><button data-type="badge">吧唧</button></div><div id="fullTable"></div></div>
+<div class="browse"><div class="catalogline"><b>全部款式 <em>4</em></b><span>我的款式　0</span></div><div class="filters"><b>全部　4</b><span>平面设计　3</span><span>活动物料　4</span><span>谷子　4</span></div><div class="cards" id="cards"></div></div></div>
+</section></main></div></body></html>

@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --background: #f5f5ef;
+  --text: #182822;
+  --muted: #4c6257;
+  --green: #235941;
+  --line: #d6ded5;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.55 Inter, 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid #1e6e54; outline-offset: 4px; }
+
+.layout { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+.site-header { border-block-end: 1px solid var(--line); }
+.site-header .layout { display: flex; align-items: center; min-height: 66px; }
+.brand { font-size: 1.2rem; font-weight: 790; letter-spacing: -.04em; text-decoration: none; }
+.intro { margin-block: clamp(40px, 7vw, 84px) 34px; }
+.intro h1 { font-size: clamp(2.5rem, 6vw, 4.35rem); line-height: 1.12; letter-spacing: -.055em; }
+.intro p { margin-top: 14px; color: var(--muted); }
+
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding-bottom: 48px; }
+.project { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+.project-content { flex: 1; padding: clamp(22px, 3.2vw, 38px); }
+.category { font-size: .875rem; font-weight: 650; color: var(--green); }
+.project h2 { margin-block: 8px 10px; font-size: clamp(1.55rem, 3.3vw, 2rem); line-height: 1.22; letter-spacing: -.035em; }
+.project h2 + p { max-width: 24em; color: var(--muted); }
+.procurement { background: #e8f1e9; border-color: #c9d9cd; }
+.open { display: inline-flex; align-items: center; min-height: 44px; margin-top: 28px; padding: 8px 16px; border: 1px solid var(--green); border-radius: 8px; color: var(--green); text-decoration: none; font-weight: 620; }
+.procurement .open { background: var(--green); color: #fff; }
+.open:hover { background: #d8e8db; color: var(--green); }
+.procurement .open:hover { background: #174632; color: #fff; }
+.project-links { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 12px clamp(22px, 3.2vw, 38px); border-top: 1px solid var(--line); color: var(--green); font-size: .875rem; }
+.project-links a { display: inline-flex; align-items: center; min-height: 36px; text-decoration-color: transparent; text-underline-offset: 4px; }
+.project-links a:hover { text-decoration-color: currentColor; }
+
+@media (max-width: 660px) {
+  .layout { width: calc(100% - 32px); }
+  .projects { grid-template-columns: 1fr; }
+}

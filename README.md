@@ -1,2 +1,68 @@
-# useit-prototypes
-UseIt 原型库，集中发布和评审可公开分享的交互原型。
+# UseIt 原型库
+
+面向同事或访客公开分享的 UseIt 交互原型统一放在本仓库，由现有 GitHub Pages 站点发布。
+
+- [原型库首页](https://li-fei-fei-ya.github.io/useit-prototypes/)
+- [采购工作台](https://li-fei-fei-ya.github.io/useit-prototypes/pages/procurement-workbench/)。用模拟订单演示批量下载、分批发包、付款后登记和原订单回查。
+- [制品价格展示](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/)。包含[创作首页](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#create)、[创作画布](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#canvas)、[设计预览](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#preview)、[挂件详情](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#detail)和[制品目录](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#catalog)。原有带 `#` 的价格页面链接会转到对应页面。
+- [迁移前的提交记录](https://github.com/li-fei-fei-ya/useit-pricing-preview/commits/main/)
+- [成员操作手册](CONTRIBUTING.md)，从准备原型、复制 AI 提示词到发布验收。
+- [PR 模板](.github/pull_request_template.md)，GitHub 创建 PR 时自动带出。
+
+价格示意以美元显示。创作首页的活动和作品是用于布局评审的静态样例，取自 [UseIt 创作首页](https://studio.useit.im/#/create)。
+
+## 仓库结构
+
+首版沿用仓库 `useit-prototypes` 和现有「UseIt 原型库」首页。仓库结构如下。成员用 AI 准备提交材料，在 GitHub 网页上传并发起 PR，所有发布由原型库负责人审核。
+
+```text
+useit-prototypes/
+├── index.html                      # 现有原型库首页，新增原型时在这里加入口
+├── pages/                          # 一个原型一个目录
+│   ├── pricing/index.html
+│   └── procurement-workbench/index.html
+├── assets/                         # 原型素材用 assets/<原型标识>/ 归档
+├── README.md                       # 仓库说明和分享链接
+├── CONTRIBUTING.md                 # 成员网页操作手册
+└── .github/
+    ├── CODEOWNERS                  # 管理员填写唯一审核人的 GitHub 用户名
+    └── pull_request_template.md    # 统一 PR 说明
+```
+
+## 模块和命名
+
+每个原型选一个主模块，以**本次评审想做的决定**作为归类依据。成员在 PR 写明模块。首页条目需要展示模块时，用中文名称写在该条目的说明里。文件夹按原型命名，调整模块时沿用原路径。
+
+| 模块 | 收录内容 |
+|---|---|
+| 核心产品 | 用户完成产品主要任务的流程，例如创建项目、编辑内容、团队协作 |
+| 增长与转化 | 帮助新用户了解、注册或开始使用产品的流程，例如官网、注册、首次引导 |
+| 商业化 | 与交易和收入相关的流程，例如套餐、定价、付费升级、订阅、账单 |
+| 运营与管理 | 运营、客服和后台管理流程，例如审核、配置、运营后台 |
+
+例如，评审「怎样提高注册完成率」归增长与转化，评审「团队成员如何协作完成项目」归核心产品。成员在 PR 写明拟归模块和理由，由审核人确认。有一类需求反复无法归入现有模块时，再由管理员更新模块表。
+
+- 原型标识使用小写英文字母、数字和连字符，例如 `procurement-workbench`，在仓库内唯一。
+- 新增原型时建立 `pages/<原型标识>/index.html`，配套素材放在 `assets/<原型标识>/`，同步更新根目录 `index.html` 和 `README.md` 的入口。更新已有原型时沿用标识和链接。
+- 一条 PR 只处理一个原型。归档时在首页标记「已归档」，保留仍有评审价值的链接。彻底下线通过 PR 同步移除首页入口、README 链接和对应站点文件。
+- 外部已托管原型可在首页和 README 登记 HTTPS 链接。审核决定它何时出现在本站目录，外链可见性由原托管平台控制。
+
+### 同一模块有多个原型
+
+同一个模块可以收录多个原型，包括同一评审议题的不同方案。只要两个方案需要并排比较或各自分享，就给它们不同的标识、目录、登记记录和 PR，可以由不同成员负责。
+
+| 原型 | 模块 | 标识 | 正式站点上的路径 |
+|---|---|---|---|
+| 套餐定价 · 卡片版 | 商业化 | `pricing-cards` | `pages/pricing-cards/` |
+| 套餐定价 · 对比表版 | 商业化 | `pricing-comparison` | `pages/pricing-comparison/` |
+
+如果两套方案服务同一评审议题，在各自 PR 填写相同的评审问题，并附上另一条 PR 链接。若只是修订现有方案，沿用它的原标识、目录和链接。
+
+## 管理员首次配置
+
+1. **确认发布源。** 打开 **Settings → Pages**。现有首页在根目录，若当前发布源已经是 **Deploy from a branch → `main` → `/(root)`**，沿用即可。若看到不同配置，先查清实际部署来源，确保正式部署只能使用通过审核合并后的内容。[GitHub Pages 发布配置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. **加入协作文件。** 将 README、成员手册、PR 模板和 `.github/CODEOWNERS` 放入 `main`。在 `CODEOWNERS` 写 `* @实际审核人用户名`，将占位内容替换为唯一审核人的 GitHub 用户名。确认审核人和提交成员有仓库写权限。公开仓库的提交分支和 PR 在审核前也可见，提交内容须适合公开分享。[Code Owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [仓库可见性](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility)
+3. **保护 `main`。** 在 **Settings → Rules → Rulesets** 新建生效的分支规则，目标为 `main`。开启 **Require a pull request before merging**、**至少 1 个批准**、**Require review from Code Owners** 和 **Dismiss stale pull request approvals when new commits are pushed**。留空绕过名单。若原型由审核人设计，由另一位成员发起 PR，审核人再批准。[GitHub 分支规则](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets)
+4. **用现有原型的一处小改动演练。** 由另一位成员通过网页发 PR。确认未批准时无法合并，正式站点仍显示旧版。审核人核对 **Files changed** 和预览，点击 **Approve**，再合并。提交人等部署成功，在未登录窗口验证首页、原型直链和旧的分享入口。[GitHub PR 审核](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/approving-a-pull-request-with-required-reviews)
+
+如果发布后发现错误，由审核人发起或安排提交人发起回滚 PR，撤销对应改动，重新部署后检查首页和原型直链。
