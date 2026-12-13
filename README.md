@@ -5,6 +5,7 @@
 - [原型库首页](https://li-fei-fei-ya.github.io/useit-prototypes/)
 - [采购工作台](https://li-fei-fei-ya.github.io/useit-prototypes/pages/procurement-workbench/)。用模拟订单演示批量下载、分批发包、付款后登记和原订单回查。
 - [实物履约管理后台](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-admin/)。用模拟订单演练供应商来货、逐包实收质检、库存入库和用户发货。可直接打开[订单列表](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-admin/#orders)和[拆包来货样单](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-admin/#inbound?q=DEMO-SPLIT-01)。
+  - [国内履约流程对照版](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-admin-inbound-flow/)。提交人为 `@li-fei-fei-ya`。用演练样单比较商家发货、到仓质检、差异跟进和岗位交接。
 - [制品价格展示](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/)。包含[创作首页](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#create)、[创作画布](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#canvas)、[设计预览](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#preview)、[挂件详情](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#detail)和[制品目录](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#catalog)。原有带 `#` 的价格页面链接会转到对应页面。
 - [迁移前的提交记录](https://github.com/li-fei-fei-ya/useit-pricing-preview/commits/main/)
 - [成员操作手册](CONTRIBUTING.md)，从准备原型、复制 AI 提示词到发布验收。
