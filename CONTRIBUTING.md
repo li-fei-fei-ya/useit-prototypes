@@ -1,6 +1,27 @@
 # 成员操作手册
 
-适合第一次用 GitHub 的原型提交人。你负责确认设计、点击网页按钮并验证链接，AI 帮你生成网页文件、首页入口和 PR 说明。开始前请接受管理员的仓库邀请，确认可以创建自己的分支。这个仓库的分支和 PR 都可以公开访问，提交前先确认文件和素材适合公开。
+适合第一次用 GitHub 的原型提交人。开始前请接受管理员的仓库邀请，确认可以创建自己的分支。这个仓库的分支和 PR 都可以公开访问，提交前先确认文件和素材适合公开。
+
+## 用一句话交给 AI 提交
+
+在能访问 `useit-prototypes` 的 AI 工作区打开仓库，附上原型文件，说一句即可。
+
+> 帮我把这个原型上传到 GitHub 仓库中。
+
+如果用其他 AI 或网页工具，可以让它先读取仓库根目录的 [AGENTS.md](AGENTS.md)。AI 如获你本人 GitHub 账号的写入授权，可建分支、更新入口、填写模板并发起 PR。同事的 PR 由仓库所有者批准并合并，随后由 Pages 发布。缺少写入授权时，用下文的 GitHub 网页步骤提交 AI 准备好的文件和说明。
+
+## 同一功能的版本规则
+
+| 本次操作 | 文件和首页如何处理 |
+|---|---|
+| 新增功能 | 用新的原型标识，在 `pages/<原型标识>/` 建立入口，在首页添加卡片并更新 README 链接。 |
+| 更新当前版 | 意图明确且能对应到一个已有原型时，更新其目录，保留原链接、页面内跳转和已确认的首次提交者。 |
+| 新增对照版 | 每个方案用独立目录和链接，例如 `pages/pricing-cards/`。在同一功能的卡片下新增具名入口，保留当前版的主入口。 |
+| 保留历史版 | 为需留档的版本建立独立链接，例如 `pages/pricing-v1/`，在入口标明「历史版」。保存当时的必要资源，后续迭代使用当前版目录。 |
+
+希望两套方案并存时，说「帮我把这个原型上传到 GitHub，作为对照版」。如果 AI 发现已有相近方案，但无法判断该更新当前版还是新增对照版，先确认一次。新增独立原型或版本时使用已确认的首次提交者 GitHub 账号。
+
+下面的步骤可以用于在 GitHub 网页手动提交。
 
 | 网页上的词 | 在这套流程里的意思 |
 |---|---|
@@ -37,7 +58,7 @@
 
 拿到文件后，从 AI 给出的本地预览入口打开页面，按主要操作走一遍。若收到 ZIP，先解压并找到 `pages/` 下**直接包含 `index.html` 的原型文件夹**，以及 `assets/` 下对应的素材文件夹。本地预览需要运行服务时，让 AI 帮你启动。给审核人的 PR 写明如何从提交分支获取文件、如何预览、打开后要点哪里。`localhost` 网址只能在启动预览的电脑上使用。截图和录屏可以作为补充。
 
-如果你和同事针对同一议题做两套需要同时保留的方案，把「本次范围」填为「新增独立方案」，并在开始前约定不同的原型标识和分支。例如你用 `pricing-cards`，同事用 `pricing-comparison`。你们可以选同一个模块，各自上传和发 PR。[同一模块有多个原型](README.md#同一模块有多个原型)
+如果你和同事分别准备同一功能的对照方案，在开始前约定不同的原型标识和分支，例如 `pricing-cards` 和 `pricing-comparison`。各自的 PR 都填写相同的所属功能，例如「制品价格展示」。
 
 ## 2. 在 GitHub 网页创建提交分支
 
@@ -61,7 +82,8 @@
 ```text
 请依据原型库规范，帮我准备首页入口、README 链接和 GitHub PR 说明。
 
-操作：[新增 / 更新 / 归档 / 登记外部链接]
+操作：[新增功能 / 更新当前版 / 新增对照版 / 保留历史版 / 归档 / 下线 / 登记外部链接]
+所属功能：[例如 制品价格展示]
 原型标识和名称：[填写]
 评审目标和变更：[填写]
 负责人：[填写]
@@ -83,7 +105,7 @@
 ## 5. 提交审核并处理反馈
 
 1. 在 GitHub 点 **Pull requests → New pull request**。`base` 选 `main`，`compare` 选自己的 `prototype/...` 分支。
-2. 填写标题和 [PR 模板](.github/pull_request_template.md)，点 **Create pull request**。尚在准备中可先选 **Create draft pull request**，准备好后点 **Ready for review**。在 **Reviewers** 确认唯一审核人已收到请求。[GitHub 创建 PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) · [Code Owner 审核请求](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
+2. 填写标题和 [PR 模板](.github/pull_request_template.md)，点 **Create pull request**。尚在准备中可先选 **Create draft pull request**，准备好后点 **Ready for review**。同事发起的 PR 在 **Reviewers** 核对仓库所有者已收到审核请求。仓库所有者发起自己的 PR 后，可用 GitHub 的管理员合并操作。[GitHub 创建 PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) · [Code Owner 审核请求](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 3. 在 **Files changed** 核对变更是否只涉及本次原型、配套素材及必要的首页和 README 入口。收到反馈时，把具体意见交给 AI 修改，再往**原分支**提交，现有 PR 会自动更新。更新后在 PR 里回复已修复的内容和复测结果。
 
 两条 PR 可以并行准备。若其中一条合并后，另一条在 `index.html` 或 `README.md` 出现冲突，先打开 `main` 对应文件的最新版，再请 AI 把自己的原型入口加进去。核对已合并的方案和自己的方案都在，再回到原 PR 处理冲突并请审核人重新确认。
