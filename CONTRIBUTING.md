@@ -8,7 +8,7 @@
 
 > 帮我把这个原型上传到 GitHub 仓库中。
 
-如果用其他 AI 或网页工具，可以让它先读取仓库根目录的 [AGENTS.md](AGENTS.md)。AI 如获你本人 GitHub 账号的写入授权，可建分支、更新入口、填写模板并发起 PR。审核人批准并合并后由 Pages 发布。缺少写入授权时，用下文的 GitHub 网页步骤提交 AI 准备好的文件和说明。
+如果用其他 AI 或网页工具，可以让它先读取仓库根目录的 [AGENTS.md](AGENTS.md)。AI 如获你本人 GitHub 账号的写入授权，可建分支、更新入口、填写模板并发起 PR。同事的 PR 由仓库所有者批准并合并，随后由 Pages 发布。缺少写入授权时，用下文的 GitHub 网页步骤提交 AI 准备好的文件和说明。
 
 ## 同一功能的版本规则
 
@@ -105,7 +105,7 @@
 ## 5. 提交审核并处理反馈
 
 1. 在 GitHub 点 **Pull requests → New pull request**。`base` 选 `main`，`compare` 选自己的 `prototype/...` 分支。
-2. 填写标题和 [PR 模板](.github/pull_request_template.md)，点 **Create pull request**。尚在准备中可先选 **Create draft pull request**，准备好后点 **Ready for review**。在 **Reviewers** 确认唯一审核人已收到请求。[GitHub 创建 PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) · [Code Owner 审核请求](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
+2. 填写标题和 [PR 模板](.github/pull_request_template.md)，点 **Create pull request**。尚在准备中可先选 **Create draft pull request**，准备好后点 **Ready for review**。同事发起的 PR 在 **Reviewers** 核对仓库所有者已收到审核请求。仓库所有者发起自己的 PR 后，可用 GitHub 的管理员合并操作。[GitHub 创建 PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) · [Code Owner 审核请求](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 3. 在 **Files changed** 核对变更是否只涉及本次原型、配套素材及必要的首页和 README 入口。收到反馈时，把具体意见交给 AI 修改，再往**原分支**提交，现有 PR 会自动更新。更新后在 PR 里回复已修复的内容和复测结果。
 
 两条 PR 可以并行准备。若其中一条合并后，另一条在 `index.html` 或 `README.md` 出现冲突，先打开 `main` 对应文件的最新版，再请 AI 把自己的原型入口加进去。核对已合并的方案和自己的方案都在，再回到原 PR 处理冲突并请审核人重新确认。
