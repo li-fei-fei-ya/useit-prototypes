@@ -392,6 +392,89 @@
 .reship-buttons15 input{max-width:100%;min-height:34px;background:white;color:var(--navy);border:1px solid var(--border);border-radius:7px;padding:5px 8px}
 form.reship-buttons15{align-items:end}
 form.reship-buttons15 .text-link{min-height:34px}
+.od15{--od-border:#e4e1dc;--od-muted:#697282;gap:14px;padding:16px 18px 20px;color:var(--navy);font-size:13px;grid-template-columns:minmax(0,1fr)}
+.drawer:has(.od15){width:min(950px,100vw)}
+.od15 .stepper{padding:15px 8px;background:#f7f6f4;border-color:var(--od-border);border-radius:12px}
+.od15 .stepper li{align-content:start;gap:4px}
+.od15 .stepper li>strong{font-size:13px;margin-top:3px;font-weight:600}
+.od15 .stepper li small{font-size:12px;color:#64676b}
+.od15 .stepper li.current>span{color:#a54813;border-color:#df854b;background:#fff1e7}
+.od15 .stepper li.done>span{background:#36794c;border-color:#36794c}
+.od15 .od-panel{padding:15px 16px;border-radius:12px;background:white;border:1px solid var(--od-border);min-width:0}
+.od15 h3{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;font-size:15px;line-height:1.4;font-weight:650;margin:0 0 12px}
+.od15 h3>.sub,.od15 .sub{font-size:12px;line-height:1.45;font-weight:400;margin:0;color:var(--od-muted)}
+.od15 .od-facts{margin:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px}
+.od15 .od-facts dt{margin:0 0 5px;font-size:12px;color:var(--od-muted);line-height:1.5}
+.od15 .od-facts dd{margin:0;line-height:1.45;overflow-wrap:anywhere;font-size:13px}
+.od15 .od-meta{padding:2px 2px;grid-template-columns:1fr 3.3fr 1.55fr 1fr;align-items:start}
+.od15 .od-meta dd,.od15 .od-amounts dd{font-weight:600}
+.od15 .od-meta dd .chip{vertical-align:middle}
+.od15 .od-meta>div:first-child dd{font-size:15px}
+.od15 .od-amounts>div:last-child{border-left:1px solid var(--od-border);padding-left:16px}
+.od15 .od-amounts>div:only-child{border:0;padding:0}
+.od15 .od-amounts>div:last-child dd{font-size:17px;line-height:1.2}
+.od15 .od-split{display:grid;grid-template-columns:27% minmax(0,1fr);gap:14px;align-items:start}
+.od15 .od-stack{display:grid;gap:10px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.od15 .od-products{padding:14px 10px}
+.od15 .od-products h3{padding-left:5px;justify-content:start}
+.od15 .od-products .select-wrap{display:block;margin:0 3px 9px}
+.od15 .od-products select{width:100%;height:36px;font-size:13px}
+.od15 .od-menu{display:grid;gap:5px;max-height:390px;overflow:auto;grid-template-columns:minmax(0,1fr)}
+.od15 .od-menu button{display:flex;align-items:center;gap:9px;padding:9px 7px;background:white;text-align:left;border-radius:9px;border:1px solid transparent;min-width:0;color:var(--navy);width:100%}
+.od15 .od-menu button:hover{background:#f9f8f6}
+.od15 .od-menu button[aria-pressed=true]{background:#fff6ed;border-color:#e59c69}
+.od15 .od-menu button:focus-visible{outline-offset:-3px}
+.od15 .od-menu strong{display:block;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.od15 .od-thumb{width:38px;height:38px;flex:none;display:grid;place-items:center;background:#fcf0df;color:#945021;border-radius:8px;overflow:hidden}
+.od15 .od-thumb.od-shop{background:#eaf1fa;color:#40628c}
+.od15 .od-thumb img{width:100%;height:100%;object-fit:contain}
+.od15 .od-caption,.od15 .od-row{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;overflow-wrap:anywhere;line-height:1.55}
+.od15 .od-caption{gap:5px;margin-top:4px}
+.od15 .od-caption .chip{font-size:11px;padding:2px 6px}
+.od15 .od-caption .chip i{display:none}
+.od15 .od-product{grid-template-columns:1.3fr .6fr 1.15fr 1.65fr}
+.od15 .od-product:has(>div:nth-child(3):last-child){grid-template-columns:1fr .5fr 1.5fr}
+.od15 .od-row+.od-row,.od15 .od-ticket{padding-top:10px;border-top:1px solid #eeebe7;margin-top:10px}
+.od15 .od-row>.button{margin-left:auto}
+.od15 .od-row .text-link{overflow-wrap:anywhere;white-space:normal}
+.od15 .od-row .sub{display:inline}
+.od15 .od-row>.chip{max-width:100%}
+.od15 .od-panel:has(h3>.button) h3{margin-bottom:6px}
+.od15 .od-issue{background:#fffbf5;border-color:#f4d8b6}
+.od15 .od-tech{font-size:12px;overflow-wrap:anywhere;margin:0 2px;color:var(--od-muted)}
+.od15 .od-tech summary{cursor:pointer;width:fit-content;padding:4px 0}
+.od15 .od-tech dl{margin:7px 0;display:grid;gap:6px}
+.od15 .od-tech dl>div{display:grid;grid-template-columns:90px 1fr}
+.od15 .od-tech dd{margin:0}
+.orders15 .od-user,.od15 .od-user{display:flex;gap:3px;align-items:center;min-width:0;flex-wrap:wrap}
+.orders15 .od-user{margin-top:4px}
+.orders15 .od-user button,.od15 .od-user button{display:inline-flex;align-items:center;gap:5px;min-width:0;max-width:100%;color:inherit;font:inherit;text-align:left;overflow-wrap:anywhere;border:0;background:none;cursor:pointer;padding:0}
+.orders15 .od-user button{color:var(--muted);font-size:12px}
+.od-user button svg{flex:none}
+.od-user button:hover span{color:var(--accent);text-decoration:underline}
+.od-user [role=status]{color:#21634c;font-size:11px}
+@media(max-width:800px){
+.od15 .od-meta{grid-template-columns:minmax(110px,1fr) 2fr;grid-auto-flow:row}
+.od15 .od-split{grid-template-columns:minmax(0,1fr)}
+.od15 .od-menu{grid-template-columns:repeat(2,minmax(0,1fr));max-height:210px}
+}
+@media(max-width:600px){
+.od15{gap:10px;padding:11px}
+.od15 .od-panel{padding:12px}
+.od15 .od-facts:not(.od-meta),.od15 .od-facts.od-product{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;gap:10px}
+.od15 .od-amounts>div:last-child{grid-column:1/-1;border:none;padding:0}
+.od15 .stepper{padding:10px 1px}
+.od15 .stepper li strong{font-size:11px}
+.od15 .stepper li small{font-size:10px}
+.od15 .od-products{padding:10px 7px}
+.od15 .od-menu button{gap:5px;padding:6px}
+.od15 .od-thumb{width:28px;height:28px}
+.od-footer .button{font-size:12px;padding:5px 8px;min-height:34px}
+.od-footer .actions{gap:4px}
+.od-footer .button svg{display:none}
+}
+.od15 .od-discount summary{cursor:pointer;width:fit-content}
+.od15 .od-discount .sub{margin-top:5px}
 </style><body><div id="root"></div><script type="module">function c14Seed(state){
  const samples=I5(null,{bootstrap:true,storage:{getItem(){return null},setItem(){}}});
  return xv(state,"approved-procurement-orders",{orders:wm(state,samples),resetIds:[]})
@@ -14125,249 +14208,130 @@ function zv({
     })]
   });
 }
-function N5({
-  state: i,
-  id: c,
-  line: a,
-  open: f,
-  go: M,
-  close: m
-}) {
-  var de;
-  const z = i.orders.find(S => S.id === c),
-    [X, y] = Le.useState(a || z.items[0].id),
-    [w, h] = Le.useState(""),
-    j = z.items.find(S => S.id === X),
-    x = i.outbound.find(S => S.order === c),
-    H = i.purchases.filter(S => S.rows.some(te => te.line === j.id)),
-    D = Zr(i).filter(S => _0(S,[j.id])),
-    G = i.issues.filter(S => S.order === c),
-    [Z, J] = u2(i, z)||["查订单","orders"],
-    le = z.items.filter(S => yi(i, z.id) || Ip(i, S) === S.qty).length,
-    L = z.items.filter(S => ["已齐套", "已采购"].includes(Al(i, S))).length,
-    R = z.items.length,
-    B = [["用户下单", z.date.slice(5), !0], ["商品采购", L + "/" + R + " 款已准备", L === R], ["库房收货", le + "/" + R + " 款备齐", le === R], ["打包发货", (x == null ? void 0 : x.status) || "待完成", !!(x != null && x.shippedAt)], ["用户收货", ((de = x == null ? void 0 : x.deliveredAt) == null ? void 0 : de.slice(5)) || "待完成", !!(x != null && x.deliveredAt)]],
-    ce = B.findIndex(S => !S[2]);
-  return l.jsxs(l.Fragment, {
-    children: [l.jsxs("div", {
-      className: "dialog-body order-detail",
-      children: [!z.archived && l.jsx("ol", {
-        className: "stepper",
-        children: B.map(([S, te, he], qe) => l.jsxs("li", {
-          className: he ? "done" : qe === ce ? "current" : "",
-          children: [l.jsx("span", {
-            children: he ? l.jsx(Gn, {
-              name: "check",
-              size: 14
-            }) : qe + 1
-          }), l.jsx("strong", {
-            children: S
-          }), l.jsx("small", {
-            children: te
-          })]
-        }, S))
-      }), l.jsx("div", {
-        className: "detail-meta",
-        children: l.jsx(er, {
-          items: [["订单号", z.id], ["订单状态", l.jsx(gt, {
-            children: El(i, z)
-          })], ["支付状态", evidence15(z) ? l.jsx(gt,{children:"已付款（测试）"}) : z.originalId ? "未提供" : l.jsx(gt, {
-            children: "已支付"
-          })], ["物流状态", (x == null ? void 0 : x.status) || (z.archived ? "未提供" : "待发货")], ["售后状态", G.some(S => S.scope === "售后" && S.status !== "已关闭") ? "处理中" : "—"]]
-        })
-      }), evidence15(z) ? l.jsx(orderEvidence15,{order:z,line:j.id}) : z.originalId && l.jsxs(pn, {
-        className: "detail-card",
-        children: [l.jsx(Qn, {
-          aside: l.jsx(gt, {
-            children: z.originalStatus
-          }),
-          children: "原始订单"
-        }), l.jsx(er, {
-          items: [["完整订单号", z.originalId], ["下单时间（北京）", z.date], ["客户", z.buyer]]
-        })]
-      }), !z.archived && l.jsxs(pn, {
-        className: "detail-card",
-        children: [l.jsx(Qn, {
-          children: "价格与收件信息"
-        }), l.jsx(er, {
-          items: [["整单实付", l.jsx("strong", {
-            children: evidence15(z)?testMoney15(evidence15(z).total_minor):z.price == null ? "未提供" : p2(z.price)
-          })], ["客户 / 收件人", z.buyer + " / " + z.recipient], ["收件地址", z.address], ["负责人", z.owner]]
-        })]
-      }), l.jsxs("div", {
-        className: "order-detail-grid",
-        children: [l.jsxs(pn, {
-          className: "detail-card detail-items",
-          children: [l.jsxs(Qn, {
-            children: ["订单制品 ", l.jsxs("span", {
-              className: "muted",
-              children: [R, " 款"]
-            })]
-          }), !z.archived && l.jsx(Dt, {
-            "aria-label": "制品状态",
-            placeholder: "全部状态",
-            options: ["可采购", "待复核", "已采购", "已齐套"],
-            value: w,
-            onChange: S => h(S.target.value)
-          }), l.jsx("div", {
-            className: "detail-item-list",
-            children: z.items.filter(S => !w || Al(i, S) === w).map(S => l.jsx("button", {
-              type: "button",
-              className: "detail-item " + (S.id === X ? "selected" : ""),
-              onClick: () => y(S.id),
-              children: l.jsxs("span", {
-                children: [l.jsxs("strong", {
-                  children: [S.name, " × ", S.qty]
-                }), l.jsxs("small", {
-                  children: [Al(i, S), " · ", S.snapshot ? "快照 " + S.snapshot.slice(0, 8) : S.lot.map(te => te.location).join(" / ") || "待入库"]
-                })]
-              })
-            }, S.id))
-          })]
-        }), l.jsxs("div", {
-          className: "detail-stack",
-          children: [l.jsxs(pn, {
-            className: "detail-card",
-            children: [l.jsx(Qn, {
-              children: "商品信息"
-            }), l.jsx(er, {
-              items: [["商品名称", j.name], ["制品", j.category], ["数量", j.qty + " 件"], ["规格", j.spec]]
-            })]
-          }), j.snapshot && l.jsxs(pn, {
-            className: "detail-card",
-            children: [l.jsx(Qn, {
-              children: "商品追溯"
-            }), l.jsx(er, {
-              items: [["商品明细 ID", j.id], ["快照 ID", j.snapshot]]
-            })]
-          }), z.archived ? l.jsx("p", {
-            className: "muted",
-            children: "样本中的订单已结束，未提供历史采购和物流记录。"
-          }) : l.jsxs(l.Fragment, {
-            children: [(j.sku||j.canvas15)?v15(pn,{className:"detail-card"},
-              j.canvas15?v15(Qn,null,"画布 · 按单定制"):v15(Qn,{aside:rxLink("查看现货",()=>f({kind:"sku",id:j.sku}))},"Shop · "+j.sku),
-              box15("wb-result",text15("客户购买 "+j.qty+" 件"),yi(i,c)?"已出库 "+j.received+" 件":
-                j.received>0?"已预留 "+j.received+" 件":null,
-                shopOpen(i,j)?"需采购 "+shopNeed15(j)+" 件":null),
-              v15(DispatchHistory15,{item:j}),
-              shopOpen(i,j)&&usesPacket15(j)&&label15(shopAction15(j).stage+(fileSupplier15(i,j)?" · "+(packageStep15(j)==="已发包"?"发给 ":"意向 ")+fileSupplier15(i,j):"")),
-              shopOpen(i,j)&&box15("detail-actions",rxLink("进入采购台",()=>M("proc-pool",z.id)),rxOp(shopAction15(j).label,()=>openShopStep15(j,f),true))):l.jsxs(pn, {
-              className: "detail-card",
-              children: [l.jsx(Qn, {
-                children: "生产文件"
-              }), l.jsx(er, {
-                items: [["文件版本", j.version ? "V" + j.version : "待生成"], ["当前节点", j.blocked || (j.sends.length ? "已发包" : j.downloaded ? "已下载 · 待发" : "待下载")]]
-              }), l.jsx("div", {
-                className: "detail-actions",
-                children: l.jsx(Pe, {
-                  className: "small",
-                  icon: "file",
-                  onClick: () => f({
-                    kind: "product",
-                    id: j.id
-                  }),
-                  children: "查看生产资料"
-                })
-              })]
-            }), l.jsxs(pn, {
-              className: "detail-card",
-              children: [l.jsx(Qn, {
-                children: "供应商采购"
-              }), H.length ? H.map(S => l.jsxs("div", {
-                className: "linked-line",
-                children: [l.jsx("strong", {
-                  children: S.supplier
-                }), l.jsx(dn, {
-                  onClick: () => f({
-                    kind: "purchase",
-                    id: S.id
-                  }),
-                  children: S.external
-                }), S.shop15&&S.rows.some(r=>r.line===j.id&&Number.isSafeInteger(r.totalMinor))&&label15("本款 "+procMoney15(S.rows.find(r=>r.line===j.id).totalMinor,S.currency))]
-              }, S.id)) : l.jsx("p", {
-                className: "muted",
-                children: j.sku ? yi(i,c)?"现货已随订单出库。":wh(i,j)?"库存盘点待复核。":j.received<j.qty?"等待登记采购，已预留的商品无需重复购买。":"现货已按订单预留。" : "等待采购登记。"
-              })]
-            }), G.filter(S => S.line === j.id && S.scope === "收发货").map(S => l.jsxs(pn, {
-              className: "detail-card",
-              children: [l.jsx(Qn, {
-                aside: l.jsx(Pe, {
-                  className: "small",
-                  onClick: () => f({
-                    kind: "issue",
-                    id: S.id
-                  }),
-                  children: "查看补件"
-                }),
-                children: S.status==="已关闭"?"补件已解决":j.sku&&!issueBlocksOrder(i,S)?"随单采购待补 "+S.missing+" 件 · 不影响交运":"待补 "+S.missing+" 件"
-              }), S.note]
-            }, S.id)), l.jsxs(pn, {
-              className: "detail-card",
-              children: [l.jsx(Qn, {
-                aside: l.jsx(dn, {
-                  onClick: () => yi(i, c) ? M("ledger", c) : f({
-                    kind: "readiness",
-                    id: c
-                  }),
-                  children: yi(i, c) ? "查看出库流水" : "查看齐套明细"
-                }),
-                children: "收货与库位"
-              }), l.jsx(er, {
-                items: [[j.sku ? yi(i, c) ? "已出库件数" : "现货预留" : "合格件数", j.received + " / " + j.qty + " 件"], [j.sku?"采购不合格":"不良隔离", j.rejected + " 件"], [yi(i, c) ? "出库库位" : "商品库位", j.lot.map(S => S.location + " × " + S.qty).join("、") || "—"]]
-              }), D.map(S => l.jsxs("div", {
-                className: "linked-line",
-                children: [l.jsx(dn, {
-                  onClick: () => f({
-                    kind: "parcel",
-                    id: S.id
-                  }),
-                  children: S.tracking
-                }), l.jsx(gt, {
-                  children: S.status
-                })]
-              }, S.id))]
-            })]
-          })]
-        })]
-      })]
-    }), l.jsx("footer", {
-      className: "dialog-foot",
-      children: z.archived ? l.jsx(Pe, {
-        className: "auto",
-        onClick: m,
-        children: "关闭"
-      }) : l.jsxs(l.Fragment, {
-        children: [l.jsxs("div", {
-          className: "actions",
-          children: [l.jsx(Pe, {
-            icon: "return",
-            onClick: () => f({
-              kind: "after-new",
-              id: c
-            }),
-            children: "登记售后"
-          }), (!x||x.status==="已打包") && l.jsx(Pe, {
-            onClick: () => f({
-              kind: "address-request",
-              id: c
-            }),
-            children: "申请改址"
-          })]
-        }), l.jsxs("div", {
-          className: "actions",
-          children: [l.jsx(Pe, {
-            onClick: m,
-            children: "关闭"
-          }), l.jsx(Pe, {
-            primary: !0,
-            icon: "arrow",
-            onClick: () => M(J, c),
-            children: Z
-          })]
-        })]
-      })
-    })]
-  });
+function orderUser15(o){
+  const value=o.user_id||o.userId||evidence15(o)?.user_id||({
+    "900001":"6ad59cf1-0484-4c54-864e-51c21c5e3891",
+    "900002":"4da2e3b7-fb76-478a-b38d-5955a6cc4109",
+    "900003":"f6b28f87-2e75-4a48-b0f8-e52b21b53742",
+    "900004":"ea84fce2-1b73-4125-9ca5-4e2b384c0112",
+    "900005":"ea84fce2-1b73-4125-9ca5-4e2b384c0112",
+    "900006":"ae294cdd-8e56-40a5-8150-a4d1e9fa4908"
+  })[o.id];
+  return value?String(value):"";
+}
+function OrderProgress15({s,o,out}){
+  const lines=o.items.filter(t=>!t.cancelled);
+  if(o.archived||!lines.length)return null;
+  const shipped=yi(s,o.id),ids=lines.map(t=>t.id);
+  const purchases=s.purchases.filter(p=>!p.issue&&p.rows.some(r=>ids.includes(r.line)));
+  const ordered=new Set(purchases.flatMap(p=>p.rows.map(r=>r.line)));
+  // Only the gap covered by the supplier counts. Additional Shop stock belongs to inventory.
+  const buying=lines.filter(t=>!t.sku||ordered.has(t.id)||t.received<t.qty);
+  const purchased=buying.filter(t=>ordered.has(t.id)||t.received>=t.qty).length;
+  const ready=lines.filter(t=>shipped||Ip(s,t)>=t.qty).length;
+  const last=values=>values.filter(Boolean).sort().at(-1);
+  const stamp=at=>at?.slice(5,16).replace("-","/");
+  const checked=Zr(s).filter(p=>p.checkedAt&&_0(p,ids));
+  const steps=[
+    ["用户下单",true,stamp(o.date)],
+    ["商品采购",purchased===buying.length,buying.length?purchased+"/"+buying.length+" 款已采购":"无需采购",stamp(last(purchases.map(p=>p.at)))],
+    ["仓库收货",ready===lines.length,!buying.length&&ready===lines.length?"现货已备齐":ready+"/"+lines.length+" 款已备齐",stamp(last(checked.map(p=>p.checkedAt)))],
+    ["打包发货",shipped,out?.status||"待完成",stamp(out?.shippedAt||out?.at)],
+    ["用户收货",out?.status==="已签收",stamp(out?.deliveredAt)||"待完成"]
+  ];
+  const active=steps.findIndex(t=>!t[1]);
+  return v15("ol",{className:"stepper","aria-label":"订单履约进度"},steps.map(([name,done,info,at],idx)=>v15("li",{
+    key:name,className:done?"done":idx===active?"current":"","aria-current":idx===active?"step":undefined},
+    v15("span",null,done?icon15("check",14):idx+1),text15(name),v15("small",null,info),
+    at&&v15("small",{title:"最近一次记录时间"},at))));
+}
+function OrderFacts15({items,cls=""}){
+  return v15("dl",{className:"od-facts "+cls},items.map(([label,value])=>v15("div",{key:label},
+    v15("dt",null,label),v15("dd",null,value||"—"))));
+}
+function OrderBody15({s,o,item:t,out,open,go}){
+  const orders=s.purchases.filter(p=>p.rows.some(r=>r.line===t.id));
+  const tickets=Zr(s).filter(p=>_0(p,[t.id]));
+  const issues=s.issues.filter(a=>a.line===t.id&&a.order===o.id&&a.scope==="收发货");
+  const shipped=yi(s,o.id),pending=shopOpen(s,t)&&!o.archived&&!shipped;
+  const hasPacket=usesPacket15(t),needsAction=pending&&shopAction15(t);
+  const viewPO=p=>rxLink(p.external,()=>open({kind:"purchase",id:p.id}));
+  const parts=(t.spec||"").split(" · "),hasSize=parts.length>1&&/mm/i.test(parts[0]);
+  const nameAndSource=[["商品名称",t.name],["数量",t.qty+" 件"],...(hasSize?[["尺寸",parts.shift()]]:[]),["规格",parts.join(" · ")]];
+  const card=(title,aside,...nodes)=>v15("section",{className:"od-panel"},v15("h3",null,title,aside),...nodes);
+  const stock=t.sku?rxLink("查看现货",()=>open({kind:"sku",id:t.sku})):null;
+  const supplier=fileSupplier15(s,t);
+  const fileState=t.blocked?"待复核":pending&&hasPacket?needsAction.stage:t.sends?.length?"已发包":t.downloaded?"已下载待发包":orders.length?"已采购":t.sku&&t.received>=t.qty?"无需发包":"待下载";
+  const action=pending&&rxOp(needsAction.label,()=>openShopStep15(t,open),true);
+  const original=evidence15(o);
+  return box15("od-stack",
+    card("商品信息",label15([bm(t,o),t.category,t.sku].filter(Boolean).join(" · ")),v15(OrderFacts15,{items:nameAndSource,cls:"od-product"})),
+    !o.archived&&!t.cancelled&&v15(vr.Fragment,null,
+      (hasPacket||(!t.sku&&!t.canvas15)||t.sends?.length||t.returns15?.length)&&card("生产资料",
+        !t.sku&&!t.canvas15?rxOp("查看生产资料",()=>open({kind:"product",id:t.id})):pending&&needsAction.kind!=="buy-shop"?action:null,
+        box15("od-row",tag15(fileState),t.blocked&&label15(t.blocked),
+          supplier&&v15("span",null,(currentSend15(t)?"已发给 ":"意向供应商 ")+supplier)),
+        v15(DispatchHistory15,{item:t})),
+      card("采购信息",pending?rxLink("进入采购台",()=>go("proc-pool",o.id)):stock,
+        orders.length?orders.map(p=>{
+          const row=p.rows.find(r=>r.line===t.id);
+          return v15("div",{className:"od-row",key:p.id},text15(p.supplier),viewPO(p),
+            v15("span",null,(p.issue?"补件 ":"采购 ")+row.qty+" 件"),p.shop15&&Number.isSafeInteger(row.totalMinor)&&label15("本款 "+procMoney15(row.totalMinor,p.currency)));
+        }):box15("od-row",pending?text15("需采购 "+shopNeed15(t)+" 件"):label15(wh(s,t)&&!shipped?"库存盘点待复核":t.sku&&t.received>=t.qty?shipped?"现货已出库":"现货已预留，无需采购":t.blocked||"等待登记采购"),
+          pending&&t.sku&&t.received>0&&label15("已预留 "+t.received+" 件"),pending&&stock,pending&&needsAction.kind==="buy-shop"&&action)),
+      card("仓库收货与库位",shipped?rxLink("查看出库流水",()=>go("ledger",o.id)):rxLink("查看齐套明细",()=>open({kind:"readiness",id:o.id})),
+        v15(OrderFacts15,{items:[[shipped?"已出库":t.sku?"现货预留":"合格件数",t.received+" / "+t.qty+" 件"],[t.sku?"采购不合格":"不良隔离",t.rejected+" 件"],[shipped?"出库库位":"商品库位",t.lot.map(r=>r.location+" × "+r.qty).join("、")]]}),
+        ...tickets.map(p=>v15("div",{key:p.id,className:"od-row od-ticket"},rxLink(p.tracking,()=>open({kind:"parcel",id:p.id})),label15(p.carrier),tag15(p.status),p.checkedAt&&label15("实收 "+p.checkedAt)))),
+      ...issues.map(a=>v15("section",{key:a.id,className:"od-panel od-issue"},
+        v15("h3",null,a.status==="已关闭"?"补件已解决":"待补 "+a.missing+" 件"+(t.sku&&!issueBlocksOrder(s,a)?" · 不影响交运":""),rxOp("查看补件",()=>open({kind:"issue",id:a.id}))),
+        v15("p",null,a.note)))),
+    o.archived&&label15("样本中的订单已结束，未提供历史采购和物流记录。"),
+    original?v15(orderEvidence15,{order:o,line:t.id}):
+      (o.originalId||t.snapshot)&&v15("details",{className:"od-tech"},v15("summary",null,"订单与商品追溯"),
+      v15(OrderFacts15,{items:[["订单 ID",o.originalId],["商品明细 ID",t.id],["快照 ID",t.snapshot]]})));
+}
+function N5({state:s,id,line,open,go,close}){
+  const o=s.orders.find(x=>x.id===id),out=s.outbound.find(a=>a.order===id),record=evidence15(o);
+  const [choice,choose]=Le.useState(line||o.items[0].id), [filter,setFilter]=Le.useState("");
+  const status=t=>t.cancelled?"已取消":Al(s,t);
+  const shown=o.items.filter(t=>!filter||status(t)===filter);
+  const t=shown.find(x=>x.id===choice)||shown[0];
+  const user=orderUser15(o),state=El(s,o),[label,page]=u2(s,o)||["查订单","orders"];
+  const refund=s.issues.some(a=>a.order===id&&a.scope==="售后"&&a.status!=="已关闭");
+  const discount=(record?.discount_minor||0)+(record?.shipping_discount_minor||0);
+  const values=record?[["商品小计",testMoney15(record.item_minor)],["运费",testMoney15(record.shipping_minor)],["税费",testMoney15(record.tax_minor)],["优惠金额",discount?v15("details",{className:"od-discount"},
+    v15("summary",null,"−"+testMoney15(discount)),
+    label15("商品优惠 "+testMoney15(record.discount_minor||0)),
+    label15("运费优惠 "+testMoney15(record.shipping_discount_minor||0))):"未使用"],["整单实付",testMoney15(record.total_minor)]]:
+    [["整单实付",o.price==null?"未提供":p2(o.price)]];
+  return v15(vr.Fragment,null,
+    box15("dialog-body order-detail od15",
+      v15(OrderProgress15,{s,o,out}),
+      v15(OrderFacts15,{cls:"od-meta",items:[["订单号",o.id],["用户 ID",user&&v15(CopyLine15,{id:user,user:true,full:true})],
+        ["下单时间",o.date?.slice(0,16)],["订单状态",tag15(state)]]}),
+      !o.archived&&v15("section",{className:"od-panel od-prices"},v15("h3",null,"价格明细",label15(record?"已付款（测试）":o.originalId?"支付状态未提供":"已支付")),
+        v15(OrderFacts15,{cls:"od-amounts",items:values})),
+      box15("od-split",
+        v15("section",{className:"od-panel od-products"},
+          v15("h3",null,"订单商品",label15(o.items.length+" 款")),
+          !o.archived&&v15(Dt,{"aria-label":"商品状态",placeholder:"全部状态",options:[...new Set(o.items.map(status))],value:filter,
+            onChange:e=>{setFilter(e.target.value);const first=o.items.find(x=>!e.target.value||status(x)===e.target.value);if(first&&e.target.value&&(!t||status(t)!==e.target.value))choose(first.id)}}),
+          box15("od-menu",...shown.map(x=>{
+            const loc=[...new Set(x.lot.map(a=>a.location))].join(" / ");
+            const source=bm(x,o),img=Pm[x.art];
+            return v15("button",{type:"button",key:x.id,"aria-pressed":t?.id===x.id,onClick:()=>choose(x.id)},
+              box15("od-thumb "+(x.sku?"od-shop":""),img?v15("img",{src:img,alt:""}):icon15(x.sku?"box":"file",21)),
+              v15("span",null,text15(x.name+" × "+x.qty),box15("od-caption",tag15(status(x)),label15(loc||source||""))));
+          }))),
+        t?v15(OrderBody15,{s,o,item:t,out,open,go,key:t.id}):label15("当前状态下没有商品")),
+      !o.archived&&v15("section",{className:"od-panel od-delivery"},v15("h3",null,"用户交付",label15([o.buyer&&"客户 "+o.buyer,o.owner&&"负责人 "+o.owner].filter(Boolean).join(" · "))),
+        box15("od-row",icon15("pin",16),text15("收货地址"),v15("span",null,[o.recipient,o.phone,o.address].filter(x=>x&&x!=="已脱敏").join(" · "))),
+        box15("od-row",icon15("truck",16),text15("发货物流"),v15("span",null,out?.status||"待发货"),out?.carrier&&label15(out.carrier),
+          out?.tracking&&rxLink(out.tracking,()=>open({kind:"outbound",id:out.id})),refund&&tag15("售后处理中","orange")))),
+    v15("footer",{className:"dialog-foot od-footer"},o.archived?btn15("关闭",close,{className:"auto"}):
+      v15(vr.Fragment,null,box15("actions",btn15("登记售后",()=>open({kind:"after-new",id}),{icon:"return"}),
+        (!out||out.status==="已打包")&&btn15("申请改址",()=>open({kind:"address-request",id}))),
+        box15("actions",btn15("关闭",close),btn15(label,()=>go(page,id),{primary:true,icon:"arrow"})))));
 }
 function Z5({
   state: i,
@@ -28198,7 +28162,7 @@ function kx({
       }));
       break;
     case "order":
-      he = h, te = l.jsx(N5, {
+      he = "", te = l.jsx(N5, {
         state: c,
         id: h,
         line: i.line,
@@ -29258,7 +29222,7 @@ function kx({
     title: w==="review"&&x&&c14Type(x)?c14Title(x): w === "issue" && J.scope === "收发货" ? "处理补件" : waybillTitle ?? wx[w],
     subtitle: he,
     drawer: zx.has(w),
-    wide: w === "order",
+    wide: w === "order" || w === "product" && !!x?.sku,
     onClose: M,
     onBack: m,
     children: l.jsxs(l.Fragment,{children:[te,toast15]})
@@ -29840,7 +29804,7 @@ function defaultProcIds15(group,dispatch,layer){
  const pick=layer.pick15||group.latest;
  return group.items.filter(x=>currentSend15(x)?.dispatch15===pick).map(x=>x.id);
 }
-function CopyLine15({id}){
+function CopyLine15({id,user=false,full=false}){
  const [state,set]=Le.useState(""),timer=Le.useRef(null),ref=Le.useRef(null);
  Le.useEffect(()=>()=>clearTimeout(timer.current),[]);
  async function copy(){
@@ -29859,13 +29823,13 @@ function CopyLine15({id}){
     if(ok)timer.current=setTimeout(()=>set(""),1900);
   }
  }
- return v15("div",{className:"pd-id",ref},v15("span",null,"明细 ID"),
-  v15("button",{type:"button",title:id,"aria-label":"复制商品明细 ID "+id,onClick:copy},
-   v15("span",null,id.length>15?id.slice(0,8)+"…"+id.slice(-4):id),
+ return v15("div",{className:user?"od-user":"pd-id",ref},!user&&v15("span",null,"明细 ID"),
+  v15("button",{type:"button",title:id,"aria-label":(user?"复制用户 ID ":"复制商品明细 ID ")+id,onClick:copy},
+   v15("span",null,!full&&id.length>15?id.slice(0,8)+"…"+id.slice(-4):id),
    v15("svg",{viewBox:"0 0 16 16",width:13,height:13,fill:"none",stroke:"currentColor",strokeWidth:1.35,"aria-hidden":true},
     v15("rect",{x:5.5,y:5.5,width:8.5,height:9,rx:1.6}),v15("path",{d:"M3.5 10.5H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h6.5a1 1 0 0 1 1 1v.5"})) ),
   state&&v15("span",{role:"status"},state),
-  state==="手动复制"&&v15("input",{readOnly:true,value:id,"aria-label":"完整商品明细 ID",autoFocus:true,onFocus:e=>e.target.select()}));
+  state==="手动复制"&&v15("input",{readOnly:true,value:id,"aria-label":user?"完整用户 ID":"完整商品明细 ID",autoFocus:true,onFocus:e=>e.target.select()}));
 }
 function ProcRow15({t,active,toggle,dispatch,children,download}){
  const initial=t.packet15?.need,qty=shopNeed15(t),intent=currentSend15(t)?null:t.intentName15;
@@ -30126,14 +30090,9 @@ function seedImport15(data=shopImport15){
 function orderEvidence15({order:o,line:id}){
  const row=evidence15(o),entries=sourceLines15(row),idx=Math.max(0,entries.findIndex(t=>t.item_id===id)),current=entries[idx];
  const p=o.sourceProducts15?.[idx]||o.sourceProduct15||shopImport15.products[current.style];
- const fields=[["下单时间（北京）",row.placed],["商品金额",testMoney15(row.item_minor)],["运费",testMoney15(row.shipping_minor)],["税费",testMoney15(row.tax_minor)]];
- if(row.discount_minor||row.shipping_discount_minor)fields.push(["商品优惠","−"+testMoney15(row.discount_minor)],["运费优惠","−"+testMoney15(row.shipping_discount_minor)],["订单实付",testMoney15(row.total_minor)]);
- return v15(pn,{className:"detail-card stg-evidence"},
-  v15(Qn,{aside:tag15("模拟 · 待接单 · "+row.procurement_status)},"导入时的记录"),
-  v15(er,{items:fields}),
-  v15("details",null,v15("summary",null,"核对订单和当前商品标识"),
-    v15("dl",null,...[["订单 ID",row.id],["商品名称",p.name],["商品类型",p.product_id],["来源",current.source_kind],["来源标识",p.source_key],["规格标识",p.spec_key],["设计标识",p.design_hash]].map(([name,value])=>v15("div",{key:name},v15("dt",null,name),v15("dd",null,value)))),
-    v15("small",null,"导入时的脱敏订单快照。采购、库存及发货进度仅为本地演练。")));
+ return v15("details",{className:"od-tech"},v15("summary",null,"订单与商品追溯"),
+    v15("dl",null,...[["订单 ID",row.id],["商品明细 ID",id],["快照 ID",current.snapshot_id],["导入时状态","待接单 · "+row.procurement_status],["商品名称",p.name],["商品类型",p.product_id],["来源",current.source_kind],["来源标识",p.source_key],["规格标识",p.spec_key],["设计标识",p.design_hash]].map(([name,value])=>v15("div",{key:name},v15("dt",null,name),v15("dd",null,value)))),
+    v15("small",null,"导入时的脱敏订单快照。采购、库存及发货进度仅为本地演练。"));
 }
 
 const ov = "useit-fulfillment-c15-public-v1",
@@ -30530,8 +30489,7 @@ function Shipping15(props){
  const {page,go,state:s}=props,inbound=page==='inbound'||page==='in-issues',issue=page==='in-issues',ready=page==='readiness';
  const missing=s2(s).readiness.filter(x=>!x.complete).length,cases=inbound?rxCases(s):[],problems=cases.filter(g=>g.active.length).length;
  let tab=inbound?["扫码收货","来货异常 · "+problems+" 单"]:["打包与交运","齐套进度 · "+missing+" 单待齐"],keys=inbound?["inbound","in-issues"]:["outbound","readiness"];
- return v15(vr.Fragment,null,box15("subrow15",switch15(tab,tab[issue||ready?1:0],val=>go(keys[tab.indexOf(val)])),
- inbound?link15("按采购单跟进 →",()=>go('tracking')):null),
+ return v15(vr.Fragment,null,box15("subrow15",switch15(tab,tab[issue||ready?1:0],val=>go(keys[tab.indexOf(val)]))),
  issue?v15(y5,{...props,cases}):ready?v15(V5,props):inbound?v15(b5,{...props,cases}):v15(J7,props));
 }
 function pending15(s) {
@@ -30607,7 +30565,8 @@ function Orders15({state:s,routeQuery,routeSource,go,open}){
   const valid=o.items.filter(x=>!x.cancelled),ids=o.items.map(x=>x.id),sources=[...new Set(o.items.map(x=>bm(x,o)).filter(Boolean))],po=s.purchases.filter(a=>a.rows.some(r=>ids.includes(r.line))),vendors=[...new Set(po.map(a=>a.supplier).concat(o.items.flatMap(x=>(x.sends||[]).map(t=>t.supplier))).filter(Boolean))],parcel=Zr(s).filter(t=>_0(t,ids)).map(t=>t.tracking),out=s.outbound.find(t=>t.order===o.id),stage=El(s,o),
   issues=pend.filter(t=>t.oid===o.id),mode=valid.length&&valid.every(x=>x.sku)?"纯现货":valid.some(x=>x.sku)?"混合订单":"纯定制", kit=l2(s,o),sent=["已寄出","已签收"].includes(stage),
   dest=evidence15(o)&&!o.fixedCountry?[o.region,evidence15(o).area.split(" · ")[o.region==="CN"?1:0]||evidence15(o).area].join(" · "):[o.region,o.address?.split(/[\s·]/)[0]].filter(Boolean).filter((a,i,b)=>b.indexOf(a)===i).join(" · "),
-  tags=[["订单号",o.id,o.originalId],["供应商订单号",...po.map(x=>x.external)],["来货运单",...parcel],["用户运单",out?.tracking],["明细",...ids],["客户",o.buyer,o.recipient,o.phone,o.address],["商品",...o.items.flatMap(t=>[t.name,t.sku,t.snapshot])],["供应商",...vendors],["工单",...issues.map(t=>t.id)],
+  uid=orderUser15(o),
+  tags=[["订单号",o.id,o.originalId],["用户 ID",uid,uid&&uid.slice(0,8)+"…"+uid.slice(-4)],["供应商订单号",...po.map(x=>x.external)],["来货运单",...parcel],["用户运单",out?.tracking],["明细",...ids],["客户",o.buyer,o.recipient,o.phone,o.address],["商品",...o.items.flatMap(t=>[t.name,t.sku,t.snapshot])],["供应商",...vendors],["工单",...issues.map(t=>t.id)],
     ["来源",...sources],["履约方式",mode],["异常原因",...issues.flatMap(h=>[h.title,h.type,h.scope,h.note])],
     ["地区",dest,o.region,o.region==="CN"?"中国大陆":"",!o.fixedCountry&&evidence15(o)?.area]];
   let match="",score=0;
@@ -30643,7 +30602,7 @@ function Orders15({state:s,routeQuery,routeSource,go,open}){
   const desc=sent?out?.tracking||"已出库":valid.some(t=>wh(s,t))?"盘点待复核 · 已暂停分配":!kit.total?"无需履约":missing?"待补发 "+missing+" 件":mode==="纯现货"?shopNote:ratio===1?"已齐套":"还缺 "+(kit.total-ready)+" 件";
   return v15(vr.Fragment,{key:o.id},
    v15('tr',{className:expanded?'expanded-row order15':'order15'},
-    col15(link15('#'+o.id,()=>open({kind:'order',id:o.id})),label15((sources.join(' / ')||'—')+" · "+short15(o.date)),match?v15('small',{className:'hit15'},"命中"+match):null),
+    col15(link15('#'+o.id,()=>open({kind:'order',id:o.id})),orderUser15(o)?v15(CopyLine15,{id:orderUser15(o),user:true}):label15("—"),match?v15('small',{className:'hit15'},"命中"+match):null),
     col15(text15(o.buyer||o.recipient),label15(dest||'待补地址')),
     col15(box15('sku15',first.art&&Pm[first.art]?v15(Jp,{item:first}):box15("blank15",icon15(first.sku?"box":"file",17)),v15('div',null,v15('button',{className:'product15',onClick:()=>setFold(x=>expanded?x.filter(id=>id!==o.id):[...x,o.id]),"aria-expanded":expanded},first.name+(o.items.length>1?" 等":""),icon15(expanded?"down":"right",13)),label15(evidence15(o)?(o.items.length>1?o.items.length+" 款 · ":"")+kit.total+" 件 · "+testMoney15(evidence15(o).total_minor):mode+" · "+valid.length+" 款 "+kit.total+" 件")))),
     col15(box15("rate15",text15(kit.total?(sent?kit.total+" 件已寄出":ready+" / "+kit.total+" 件备齐"):"—"),!sent&&kit.total>0?v15("div",{className:"meter15","aria-hidden":true},v15('span',{style:{width:ratio*100+'%',background:ratio===1?"#228570":undefined}})):null,label15(desc))),
@@ -30655,12 +30614,12 @@ function Orders15({state:s,routeQuery,routeSource,go,open}){
       return box15("item15",text15(x.name+" × "+x.qty),label15(x.id+" · "+(bm(x,o)||"来源待核实")),v15('span',null,x.cancelled?"已取消":x.sku?"预留 "+x.received+" 件":"采购 "+purchased+" 件 · 实收 "+(x.received+(x.rejected||0))+" 件 · 合格 "+x.received+" 件"),link15("查看商品",()=>open({kind:"order",id:o.id,line:x.id})))})
    )):null)
  }
- return v15(pn,{className:"orders15"},box15('line15 orderfilter15',search15(p.term,t=>write("term",t),"搜索订单、客户、商品、供应商、运单号、来源、履约方式、异常或地区"),
+ return v15(pn,{className:"orders15"},box15('line15 orderfilter15',search15(p.term,t=>write("term",t),"搜索订单、用户 ID、客户、商品、供应商、运单号、来源、履约方式、异常或地区"),
  opt15("全部状态",p.status,["待接单","制作中","需处理","待打包","待交运","已寄出","已签收","已取消","已完成"],t=>write("status",t)),
  box15("dates15",v15("span",null,"下单"),v15("input",{type:"date","aria-label":"开始日期",value:p.from,max:p.to,onChange:change('from')}),v15("span",null,"至"),v15("input",{type:"date","aria-label":"结束日期",min:p.from,value:p.to,onChange:change('to')})),
  btn15("重置",()=>{edit(def);setFold([])},{quiet:true})),
  box15("listnote15",text15("共 "+rows.length+" 单"),label15('备齐件数按合格定制件和已预留现货计算'),p.from&&p.to&&p.from>p.to?tag15("结束日应不早于开始日","red"):null),
- table15("客户订单列表",["订单 / 来源","客户 / 地区","商品","履约进度","当前状态","异常提示","操作"],rows.map(render),934));
+ table15("客户订单列表",["订单 / 用户 ID","客户 / 地区","商品","履约进度","当前状态","异常提示","操作"],rows.map(render),934));
 }
 
 
