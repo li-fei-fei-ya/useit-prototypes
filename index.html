@@ -15,72 +15,187 @@
     openLegacyPricingLink();
     addEventListener('hashchange', openLegacyPricingLink);
   </script>
-  <link rel="stylesheet" href="assets/library/style.css">
+  <link rel="stylesheet" href="assets/library/style.css?v=5">
+  <script defer src="assets/library/library.js?v=2"></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="layout">
-      <a class="brand" href="./" aria-label="UseIt 原型库首页">UseIt</a>
+  <header class="masthead">
+    <h1><a href="./"><span><b>Use</b>It</span> 原型库</a></h1>
+    <div class="subtitle" aria-hidden="true">PROTOTYPE<br>LIBRARY</div>
+    <div class="search" role="search" hidden>
+      <label for="query" class="icon search-icon">搜索原型</label>
+      <input type="search" id="query" placeholder="搜索名称或版本号" autocomplete="off" aria-keyshortcuts="/">
+      <kbd>/</kbd>
+      <button type="button" id="clear" aria-label="清空搜索" hidden><span class="icon clear-icon"></span></button>
     </div>
   </header>
-  <main class="layout">
-    <div class="intro">
-      <h1>原型库</h1>
-      <p>打开交互原型，走一遍操作流程。</p>
+  <main>
+    <div class="toolbar" hidden>
+      <div class="filters" role="group" aria-label="原型分类">
+        <button data-filter="all" aria-pressed="true">全部</button>
+        <button data-filter="admin" aria-pressed="false">履约后台</button>
+        <button data-filter="workbench" aria-pressed="false">履约工作台</button>
+        <button data-filter="other" aria-pressed="false">其他原型</button>
+      </div>
+      <div class="views" role="group" aria-label="显示方式">
+        <button data-view="stack" aria-label="叠卡视图" title="叠卡视图" aria-pressed="true"><span class="icon stack-icon"></span></button>
+        <button data-view="list" aria-label="列表视图" title="列表视图" aria-pressed="false"><span class="icon list-icon"></span></button>
+      </div>
     </div>
-    <div class="projects">
-      <article class="project procurement" aria-labelledby="procurement-title">
-        <div class="project-content">
-          <p class="category">订单履约</p>
-          <h2 id="procurement-title">采购工作台</h2>
-          <p>用模拟订单试走批量下载、分批发包、付款后登记和原订单回查。</p>
-          <a class="open" href="pages/procurement-workbench/" aria-label="打开采购工作台原型">打开原型</a>
-        </div>
-      </article>
-      <article class="project" aria-labelledby="fulfillment-title">
-        <div class="project-content">
-          <p class="category">运营与管理</p>
-          <h2 id="fulfillment-title">实物履约管理后台</h2>
-          <p>用模拟订单演练分批收货、实收质检、订单齐套、分区仓储和拣货发货。</p>
-          <a class="open" href="pages/fulfillment-admin/" aria-label="打开实物履约管理后台原型">打开原型</a>
-        </div>
-        <nav class="project-links" aria-label="实物履约管理后台的演示入口">
-          <a href="pages/fulfillment-admin/#orders">订单列表</a>
-          <a href="pages/fulfillment-admin/#inbound?q=DEMO-SPLIT-01">拆包来货样单</a>
-          <a href="pages/fulfillment-admin/#readiness?q=U10001">齐套管理样单</a>
-          <a href="pages/fulfillment-admin/#stock">仓储与库存</a>
-          <a href="pages/fulfillment-admin-inbound-flow/">国内履约流程对照版</a>
-          <a href="pages/fulfillment-workbench-v33/">履约工作台 V3.3 · 差异与分批交寄</a>
-          <a href="pages/fulfillment-workbench-v41/">履约工作台 V4.1 · 来货跟进与按票交寄</a>
-          <a href="pages/fulfillment-workbench-v40/">履约工作台 V4.0 · 融合版</a>
-          <a href="pages/fulfillment-workbench-v35/">履约工作台 V3.5 · 分批补寄与退款结案</a>
-          <a href="pages/fulfillment-workbench-v34/">履约工作台 V3.4 · 分批退件与售后</a>
-          <a href="pages/fulfillment-fusion-c/#desk">履约后台 C 版 · 岗位待办与收发货</a>
-          <a href="pages/fulfillment-c15/#orders">履约后台 C1.5 · 订单管理与采购跟单</a>
-          <a href="pages/fulfillment-c16/#proc-pool">履约后台 C1.6 · 25 单采购与履约联测</a>
-          <a href="pages/fulfillment-c17/#proc-pool">履约后台 C1.7 · 跨批次发包与采购登记</a>
-          <a href="pages/fulfillment-c19/#proc-pool">履约后台 C1.9 · Shop 商品汇总与打包发货</a>
-          <a href="pages/fulfillment-c19-inbound/?snapshot=1#inbound">履约后台 C1.9 · 多单合寄与收货质检</a>
-          <a href="pages/useit-admin-2-0/?snapshot=1#desk">useit后台admin原型2.0</a>
-          <a href="pages/fulfillment-c19-100-orders/#orders">履约后台 C1.9 · 100 单全流程仿真测试版</a>
-          <a href="pages/fulfillment-c19-100-acceptance/#orders">履约后台 C1.9 · 100 单仿真测试版（本期验收）</a>
-        </nav>
-      </article>
-      <article class="project pricing" aria-labelledby="pricing-title">
-        <div class="project-content">
-          <p class="category">创作与制品</p>
-          <h2 id="pricing-title">制品价格展示</h2>
-          <p>查看创作、设计预览和制品详情中的实物制作参考价。</p>
-          <a class="open" href="pages/pricing/" aria-label="打开制品价格展示原型">打开原型</a>
-        </div>
-        <nav class="project-links" aria-label="制品价格展示的页面">
-          <a href="pages/pricing/#create">创作首页</a>
-          <a href="pages/pricing/#canvas">创作画布</a>
-          <a href="pages/pricing/#preview">设计预览</a>
-          <a href="pages/pricing/#detail">挂件详情</a>
-          <a href="pages/pricing/#catalog">制品目录</a>
-        </nav>
-      </article>
+    <p class="sr-only" id="status" role="status"></p>
+    <div class="projects" data-layout="stack">
+      <section class="deck" data-group="admin" aria-labelledby="admin-label">
+        <h2 id="admin-label">履约后台 <small lang="en">Fulfillment Admin</small><span class="total"></span></h2>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c19-100-acceptance/#orders">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.9</span> <span class="title">100 单仿真测试 · 本期验收</span></h3>
+            <p>核对付款顺序、库存分配和订单进度。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c19-100-orders/#orders">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.9</span> <span class="title">100 单全流程仿真测试</span></h3>
+            <p>从下单到发货，跟踪 100 笔订单。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c19-inbound/?snapshot=1#inbound">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.9</span> <span class="title">多单合寄与收货质检</span></h3>
+            <p>合并登记运单，扫码后按订单分别质检。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c19/#proc-pool">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.9</span> <span class="title">Shop 商品汇总与打包发货</span></h3>
+            <p>查看商品关联订单，按库位核对装箱。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c17/#proc-pool">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.7</span> <span class="title">跨批次发包与采购登记</span></h3>
+            <p>分批下载并合并发包，登记采购信息。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c16/#proc-pool">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.6</span> <span class="title">25 单采购与履约联测</span></h3>
+            <p>核对 32 条明细，跟进发货和质检。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-c15/#orders">
+            <div class="category">履约后台</div>
+            <h3><span class="version">C1.5</span> <span class="title">订单管理与采购跟单</span></h3>
+            <p>按来源或地区查单，跟进采购和补件。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-fusion-c/#desk">
+            <div class="category">履约后台</div>
+            <h3><span class="version word">C 版</span> <span class="title">岗位待办与收发货</span></h3>
+            <p>按岗位核对拆包、齐套和装箱交接。</p>
+          </a>
+        </article>
+      </section>
+      <section class="deck" data-group="workbench" aria-labelledby="workbench-label">
+        <h2 id="workbench-label">履约工作台 <small lang="en">Fulfillment Workbench</small><span class="total"></span></h2>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-workbench-v41/">
+            <div class="category">履约工作台</div>
+            <h3><span class="version">V4.1</span> <span class="title">来货跟进与按票交寄</span></h3>
+            <p>核对多票合寄和来货缺口，分批交寄。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-workbench-v40/">
+            <div class="category">履约工作台</div>
+            <h3><span class="version">V4.0</span> <span class="title">融合版</span></h3>
+            <p>从多票登记、收货质检到齐套出库。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-workbench-v35/">
+            <div class="category">履约工作台</div>
+            <h3><span class="version">V3.5</span> <span class="title">分批补寄与退款结案</span></h3>
+            <p>核对补寄签收、退款到账和整单计时。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-workbench-v34/">
+            <div class="category">履约工作台</div>
+            <h3><span class="version">V3.4</span> <span class="title">分批退件与售后</span></h3>
+            <p>分批处理退件，演练查件和收货更正。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-workbench-v33/">
+            <div class="category">履约工作台</div>
+            <h3><span class="version">V3.3</span> <span class="title">差异与分批交寄</span></h3>
+            <p>处理不良补发、退款和紧急分批交寄。</p>
+          </a>
+        </article>
+      </section>
+      <section class="deck" data-group="other" aria-labelledby="other-label">
+        <h2 id="other-label">其他原型 <small lang="en">Other Prototypes</small><span class="total"></span></h2>
+        <article class="project">
+          <a class="open" href="pages/useit-admin-2-0/?snapshot=1#desk">
+            <div class="category">UseIt 后台</div>
+            <h3><span class="version">2.0</span> <span class="title">Admin 管理后台</span></h3>
+            <p>用 40 笔订单演练采购和库存管理。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-admin/">
+            <div class="category">运营与管理</div>
+            <h3><span class="version word">履约</span> <span class="title">实物履约管理后台</span></h3>
+            <p>从收货质检、齐套入库到拣货发货。</p>
+          </a>
+          <nav aria-label="实物履约管理后台快捷入口">
+            <a href="pages/fulfillment-admin/#orders">订单列表</a>
+            <a href="pages/fulfillment-admin/#inbound?q=DEMO-SPLIT-01">拆包来货样单</a>
+            <a href="pages/fulfillment-admin/#readiness?q=U10001">齐套管理样单</a>
+            <a href="pages/fulfillment-admin/#stock">仓储与库存</a>
+          </nav>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/fulfillment-admin-inbound-flow/">
+            <div class="category">运营与管理</div>
+            <h3><span class="version word">对照版</span> <span class="title">国内履约流程对照版</span></h3>
+            <p>比较商家发货、到仓质检和岗位交接。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/procurement-workbench/">
+            <div class="category">订单履约</div>
+            <h3><span class="version word">采购</span> <span class="title">采购工作台</span></h3>
+            <p>批量下载、分批发包、登记付款并查单。</p>
+          </a>
+        </article>
+        <article class="project">
+          <a class="open" href="pages/pricing/">
+            <div class="category">创作与制品</div>
+            <h3><span class="version word">定价</span> <span class="title">制品价格展示</span></h3>
+            <p>查看创作和预览页面的实物制作参考价。</p>
+          </a>
+          <nav aria-label="制品价格展示快捷入口">
+            <a href="pages/pricing/#create">创作首页</a>
+            <a href="pages/pricing/#canvas">创作画布</a>
+            <a href="pages/pricing/#preview">设计预览</a>
+            <a href="pages/pricing/#detail">挂件详情</a>
+            <a href="pages/pricing/#catalog">制品目录</a>
+          </nav>
+        </article>
+      </section>
+    </div>
+    <div class="empty" hidden>
+      <p>没有找到匹配的原型</p>
+      <button type="button" id="reset">查看全部原型</button>
     </div>
   </main>
 </body>
