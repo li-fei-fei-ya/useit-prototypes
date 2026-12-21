@@ -17,6 +17,8 @@
   - [履约后台 C1.7 · 跨批次发包与采购登记](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c17/#proc-pool)。负责人及首次提交人 @li-fei-fei-ya。用 [#900005](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c17/#proc-pool?q=900005) 的 4 款商品测试分两批下载、合并发包和部分退回，再按实际供应商登记采购。[订单列表](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c17/#orders)含 6 笔演练样单及 25 笔模拟历史订单。
   - [履约后台 C1.9 · Shop 商品汇总与打包发货](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19/#proc-pool)。负责人及首次提交人 @li-fei-fei-ya。展开[柿子挂件](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19/#proc-pool?q=SHOP-4B79-51D9)查看两笔关联订单及各自件数。整单齐套后，按库位逐行核对装箱，再从发货单查看客户订单。
   - [履约后台 C1.9 · 多单合寄与收货质检](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19-inbound/?snapshot=1#inbound)。负责人及首次提交人 @xuchenyang529。使用 20 笔模拟订单，在[待采购商品](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19-inbound/?snapshot=1#proc-pool)展开「月亮兔挂件」查看 5 单共 10 件，登记多笔采购共用的运单并确认合寄，扫码后按订单分卡质检。
+  - [履约后台 C1.9 · 100 单全流程仿真测试](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19-100-orders/#orders)。从下单到发货，跟踪 100 笔订单。
+  - [履约后台 C1.9 · 100 单仿真测试（本期验收）](https://li-fei-fei-ya.github.io/useit-prototypes/pages/fulfillment-c19-100-acceptance/#orders)。核对付款顺序、库存分配和订单进度。
   - [useit后台admin原型2.0](https://li-fei-fei-ya.github.io/useit-prototypes/pages/useit-admin-2-0/?snapshot=1#desk)。负责人及首次提交人 @xuchenyang529。使用 40 笔模拟订单演练订单管理、采购、收发货和库存管理。
 - [制品价格展示](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/)。包含[创作首页](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#create)、[创作画布](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#canvas)、[设计预览](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#preview)、[挂件详情](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#detail)和[制品目录](https://li-fei-fei-ya.github.io/useit-prototypes/pages/pricing/#catalog)。原有带 `#` 的价格页面链接会转到对应页面。
 - [迁移前的提交记录](https://github.com/li-fei-fei-ya/useit-pricing-preview/commits/main/)
@@ -43,6 +45,12 @@ useit-prototypes/
     ├── CODEOWNERS                  # 管理员填写唯一审核人的 GitHub 用户名
     └── pull_request_template.md    # 统一 PR 说明
 ```
+
+### 维护首页卡片
+
+每个可独立打开的版本在根目录 `index.html` 里对应一个 `article.project`。在相应的分组内复制卡片，填写分类、版本号或名称、标题、简短说明和原始链接。卡片顶端的名称和版本号始终可见。同一版本内的样单和页面直达链接放在卡片的 `nav` 里。
+
+分组容器 `section.deck` 的 `data-group` 用于首页筛选，可选 `admin`（履约后台）、`workbench`（履约工作台）和 `other`（其他原型）。编号和分类计数随卡片自动更新。首页样式、字体、图标和筛选脚本都在 `assets/library/` 下，无需构建。
 
 ## 模块和命名
 
